@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using this result or the verification code."
+title: "Exact checks for stochastic domination of the range by every spanning tree"
+type: software
+authors:
+  - family-names: LamentRain
+preferred-citation:
+  type: unpublished
+  title: "Stochastic domination of the range by every spanning tree"
+  authors:
+    - family-names: LamentRain
+  year: 2026
+  month: 12
+  notes: "Preprint, 14 December 2026."
