@@ -2,6 +2,10 @@
 
 **LamentRain — December 14, 2026**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25187766.svg)](https://doi.org/10.5281/zenodo.25187766)
+
+Archived release: [v1.1.0 on Zenodo](https://doi.org/10.5281/zenodo.25187766). The DOI identifies the archived research materials, including both manuscripts and verification code.
+
 A computer-assisted candidate proof of the strong Benjamini–Häggström–Mossel conjecture. This preprint has not been peer reviewed. Independent verification and critical feedback are welcome.
 
 - [English manuscript (PDF)](BHM-range-EN.pdf)
