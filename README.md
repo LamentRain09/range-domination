@@ -1,3 +1,17 @@
+Stochastic Domination of the Range by Spanning Trees and Paths
+
+LamentRain — December 14, 2026
+
+A computer-assisted candidate proof of the strong Benjamini–Häggström–Mossel conjecture.
+
+- "English manuscript" (BHM-range-EN.pdf)
+- "中文论文 / Chinese manuscript" (BHM-range.pdf)
+- "Verification scripts" (checks/)
+- "Computational logs" (logs/)
+
+This preprint has not been peer reviewed. Independent verification and critical feedback are welcome.
+
+---
 # 二分图随机标号的极差与路径比较
 
 拉面雨（LamentRain） · 2026 年 12 月 14 日 · 中文预印本
