@@ -1,14 +1,15 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying preprint when using this result or the verification code."
-title: "Exact checks for stochastic domination of the range by every spanning tree"
+message: "Please cite the preprint below when referring to the manuscript or its computational checks."
+title: "Range comparisons for random graph homomorphisms into the integers"
 type: software
 authors:
   - family-names: LamentRain
+date-released: 2026-12-14
 preferred-citation:
   type: unpublished
-  title: "Stochastic domination of the range by every spanning tree"
+  title: "二分图随机标号的极差与路径比较"
   authors:
     - family-names: LamentRain
   year: 2026
   month: 12
-  notes: "Preprint, 14 December 2026."
+  notes: "拉面雨 (LamentRain). Chinese preprint, 14 December 2026. Computer-assisted candidate proof."
