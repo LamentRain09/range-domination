@@ -1,0 +1,14 @@
+Width 3 boundary and width 6 ratios verified
+Finite levels: 139 thresholds, 48188578 entries tested
+Even comparisons: 49639644 anchor pairs and single indices
+k=3, M=48: rho=453991116786 / 10^14 < 332 / 10000 < eta
+k=5, M=130: rho=1036585974740 / 10^14 < 351 / 10000 < eta
+k=6, M=178: rho=1960376284293 / 10^14 < 306 / 10000 < eta
+k=7, M=270: rho=1534579778204 / 10^14 < 251 / 10000 < eta
+k=9, M=540: rho=1113799104102 / 10^14 < 180 / 10000 < eta
+k=11, M=931: rho=992700983442 / 10^14 < 133 / 10000 < eta
+k=13, M=1530: rho=764988040368 / 10^14 < 102 / 10000 < eta
+k=15, M=2340: rho=630177977639 / 10^14 < 81 / 10000 < eta
+k=17, M=3440: rho=502359048648 / 10^14 < 65 / 10000 < eta
+k=19, M=4890: rho=393177632316 / 10^14 < 53 / 10000 < eta
+k=4 elementary bounds verified

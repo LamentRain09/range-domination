@@ -1,0 +1,12 @@
+Section 3.5, k=3, t=2: (2, 3, 3, 2)
+Section 2.3, N_3 on seven vertices: [48, 50, 44]
+Section 7.2, k=21: (0, 0) (-6, 4, 0) 12
+Section 7.2, k=21: (0, 2) (-16, 4, 4) -36
+Section 7.2, k=21: (2, 2) (-38, 2, 32) 72
+Section 7.2, k=21: ('J', 'J') (-76, 14, 40) 12
+B_1(14) = 5712/3217
+Even increments at depth 15: 5712/3217, 3944/3217, 1904/3217
+k=15: paired=6300, wide_only=2980, narrow=6300 OK
+k=17: paired=10404, wide_only=4257, narrow=10404 OK
+k=19: paired=16245, wide_only=5855, narrow=16245 OK
+k=21: paired=24255, wide_only=7810, narrow=24255 OK

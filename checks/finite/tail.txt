@@ -1,0 +1,3 @@
+Exact tail tests: 6396
+Odd boundary tests: 300
+k=21, d=158, signed difference: -1018941488417656035310751317469811943938161882

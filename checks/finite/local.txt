@@ -1,0 +1,17 @@
+Short mixed products checked: 40
+Reflected boundary gradients checked
+Interval coefficients: 1 P [-2, 1, 1]
+Parity coefficients: 1 P 0 [(12, 28, 32, 32, 32, 32, 32), (2, -2, 6, 8, 8, 8, 8)]
+Parity coefficients: 1 P 1 [(4, 8, 8, 8, 8, 8, 8), (8, 14, 16, 16, 16, 16, 16)]
+Interval coefficients: 2 P [-7, 5, 1, 1]
+Parity coefficients: 2 P 1 [(20, 38, 40, 40, 40, 40, 40), (16, 28, 32, 32, 32, 32, 32)]
+Interval coefficients: 2 C [-2, 1, 3]
+Parity coefficients: 2 C 0 [(4, 2, 8, 8, 8, 8, 8), (24, 56, 64, 64, 64, 64, 64)]
+Interval coefficients: 3 P [-8, 6, 6, 1, 1]
+Parity coefficients: 3 P 0 [(20, 42, 62, 64, 64, 64, 64), (16, 68, 108, 112, 112, 112, 112), (16, 30, 46, 48, 48, 48, 48)]
+Parity coefficients: 3 P 1 [(56, 92, 96, 96, 96, 96, 96), (12, 24, 46, 48, 48, 48, 48), (32, 60, 64, 64, 64, 64, 64)]
+Interval coefficients: 4 P [-26, 22, 7, 7, 1, 1]
+Parity coefficients: 4 P 1 [(62, 128, 150, 152, 152, 152, 152), (84, 144, 188, 192, 192, 192, 192), (46, 100, 118, 120, 120, 120, 120), (36, 60, 92, 96, 96, 96, 96)]
+Interval coefficients: 4 C [-10, 8, 16, 1, 3]
+Parity coefficients: 4 C 0 [(6, 2, 18, 24, 24, 24, 24), (80, 232, 312, 320, 320, 320, 320), (16, 28, 50, 56, 56, 56, 56), (8, 64, 120, 128, 128, 128, 128)]
+All local inequalities verified

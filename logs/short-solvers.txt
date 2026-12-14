@@ -1,0 +1,80 @@
+cones.py OK
+fixed {'finite': 6070, 'unbounded': 2070} OK
+middle {'finite': 9662, 'unbounded': 6920} OK
+endpoint.py OK
+endpoint {'unbounded': 10662, 'finite': 11487} OK
+narrow.py OK
+narrow: {'base': 22149, 'slope': 12680} OK
+direct.py OK
+direct checks: {'matrix cells': 5816, 'paired': 262563, 'wide only': 67000, 'narrow combinations': 20292} OK
+check_odd.py OK
+Section 3.5, k=3, t=2: (2, 3, 3, 2)
+Section 2.3, N_3 on seven vertices: [48, 50, 44]
+Section 7.2, k=21: (0, 0) (-6, 4, 0) 12
+Section 7.2, k=21: (0, 2) (-16, 4, 4) -36
+Section 7.2, k=21: (2, 2) (-38, 2, 32) 72
+Section 7.2, k=21: ('J', 'J') (-76, 14, 40) 12
+B_1(14) = 5712/3217
+Even increments at depth 15: 5712/3217, 3944/3217, 1904/3217
+k=15: paired=6300, wide_only=2980, narrow=6300 OK
+k=17: paired=10404, wide_only=4257, narrow=10404 OK
+k=19: paired=16245, wide_only=5855, narrow=16245 OK
+k=21: paired=24255, wide_only=7810, narrow=24255 OK
+check_even.py OK
+k=20,22,...,58: gradient and interval checks OK
+Short mixed pairs=800, parity profiles=1640 OK
+z3_check.py exception.smt2 unsat
+second.py exception.smt2 unsat
+z3_check.py five_0.smt2 unsat
+second.py five_0.smt2 unsat
+z3_check.py five_1.smt2 unsat
+second.py five_1.smt2 unsat
+z3_check.py four_0.smt2 unsat
+second.py four_0.smt2 unsat
+z3_check.py four_1.smt2 unsat
+second.py four_1.smt2 unsat
+z3_check.py middle_1.smt2 unsat
+second.py middle_1.smt2 unsat
+z3_check.py middle_2.smt2 unsat
+second.py middle_2.smt2 unsat
+z3_check.py new_three.smt2 unsat
+second.py new_three.smt2 unsat
+z3_check.py paired_-1.smt2 unsat
+second.py paired_-1.smt2 unsat
+z3_check.py paired_-2.smt2 unsat
+second.py paired_-2.smt2 unsat
+z3_check.py paired_-3.smt2 unsat
+second.py paired_-3.smt2 unsat
+z3_check.py paired_0.smt2 unsat
+second.py paired_0.smt2 unsat
+z3_check.py paired_1.smt2 unsat
+second.py paired_1.smt2 unsat
+z3_check.py paired_2.smt2 unsat
+second.py paired_2.smt2 unsat
+z3_check.py paired_3.smt2 unsat
+second.py paired_3.smt2 unsat
+z3_check.py row1.smt2 unsat
+second.py row1.smt2 unsat
+z3_check.py two_at_one.smt2 unsat
+second.py two_at_one.smt2 unsat
+audit OK
+local_checks OK
+tail_checks OK
+check_split OK
+marktest OK
+1/14  cut  k=3 OK
+2/14  cut  k=5 OK
+3/14  cut  k=7 OK
+4/14  cut  k=9 OK
+5/14  even  k=8 OK
+6/14  even  k=10 OK
+7/14  even  k=12 OK
+8/14  even  k=14 OK
+9/14  even  k=16 OK
+10/14  even  k=18 OK
+11/14  cut  k=11 OK
+12/14  cut  k=4 OK
+13/14  cut  k=6 OK
+14/14  cut  k=13 OK
+Regenerated the 14 rows needed with Appendix A.
+All selected checks passed. Mode: short + Appendix A
