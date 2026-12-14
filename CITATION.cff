@@ -1,15 +1,17 @@
 cff-version: 1.2.0
 message: "Please cite the preprint below when referring to the manuscript or its computational checks."
-title: "Range comparisons for random graph homomorphisms into the integers"
+title: "Stochastic Domination of the Range by Spanning Trees and Paths"
 type: software
 authors:
   - family-names: LamentRain
 date-released: 2026-12-14
+repository-code: "https://github.com/LamentRain09/range-domination"
 preferred-citation:
   type: unpublished
-  title: "二分图随机标号的极差与路径比较"
+  title: "Stochastic Domination of the Range by Spanning Trees and Paths: A Candidate Proof of the Strong Benjamini–Häggström–Mossel Conjecture"
   authors:
     - family-names: LamentRain
   year: 2026
   month: 12
-  notes: "拉面雨 (LamentRain). Chinese preprint, 14 December 2026. Computer-assisted candidate proof."
+  url: "https://github.com/LamentRain09/range-domination/blob/main/BHM-range-EN.pdf"
+  notes: "English preprint, 14 December 2026. Computer-assisted candidate proof; not peer reviewed. Chinese manuscript also available."

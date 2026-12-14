@@ -1,15 +1,16 @@
-Stochastic Domination of the Range by Spanning Trees and Paths
+# Stochastic Domination of the Range by Spanning Trees and Paths
 
-LamentRain — December 14, 2026
+**LamentRain — December 14, 2026**
 
-A computer-assisted candidate proof of the strong Benjamini–Häggström–Mossel conjecture.
+A computer-assisted candidate proof of the strong Benjamini–Häggström–Mossel conjecture. This preprint has not been peer reviewed. Independent verification and critical feedback are welcome.
 
-- "English manuscript" (BHM-range-EN.pdf)
-- "中文论文 / Chinese manuscript" (BHM-range.pdf)
-- "Verification scripts" (checks/)
-- "Computational logs" (logs/)
+- [English manuscript (PDF)](BHM-range-EN.pdf)
+- [中文论文 / Chinese manuscript (PDF)](BHM-range.pdf)
+- [Verification scripts](checks/)
+- [Computational logs](logs/)
+- [Chinese Typst source](paper/main.typ)
 
-This preprint has not been peer reviewed. Independent verification and critical feedback are welcome.
+Run `python verify.py --jobs 4` for the short verification route. Add `--full` to recompute all 177 table rows, or `--solvers` for the optional solver checks. The English PDF is supplied separately; `python build.py` rebuilds the Chinese manuscript only.
 
 ---
 # 二分图随机标号的极差与路径比较
@@ -81,7 +82,7 @@ python verify.py --jobs 4 --solvers
 
 本版运行了[短路线与双求解器核对](logs/short-solvers.txt)。[逐行来源](logs/table-sources.tsv) 中的 `revision` 表示本版重新生成的 14 行，`previous-run-unchanged` 表示此前逐行复算且本版未变的 163 行。唯一改动的表格行是切分表中的 k = 6。若要从头重建全部数据，请用 `--full`。
 
-## 编译论文
+## 编译中文论文
 
 直接打开随附 PDF 即可阅读。重新编译需要 Noto Serif CJK SC、Noto Sans CJK SC、DejaVu Sans 和 DejaVu Sans Mono，排版引擎还使用 Libertinus Serif 与 New Computer Modern Math。本版使用 Python 的 Typst 包。字体版本变化可能改变换行。
 
@@ -90,12 +91,12 @@ python -m pip install -r requirements-pdf.txt
 python build.py
 ```
 
-原始发布包完整性可在重编译前使用 `sha256sum -c SHA256SUMS` 核对。所有运行命令均从仓库根目录执行。论文与程序的推导、编写和整理使用了 ChatGPT 辅助。
+仓库文件完整性可在重编译前使用 `sha256sum -c SHA256SUMS` 核对。所有运行命令均从仓库根目录执行。论文与程序的推导、编写和整理使用了 ChatGPT 辅助。
 
 ## English summary
 
-**Range comparisons for random graph homomorphisms into the integers**  
-LamentRain · Chinese preprint · 14 December 2026
+**Stochastic Domination of the Range by Spanning Trees and Paths**  
+LamentRain · English and Chinese preprints · 14 December 2026
 
 This manuscript proposes a computer-assisted proof of the strong BHM conjecture. The range is the maximum label minus the minimum. The first part compares a uniform pinned graph homomorphism with a walk on any spanning tree, even on a fixed nonempty observation set. The second compares a tree with a path of the same order at every integer threshold. The argument has not been peer reviewed.
 
